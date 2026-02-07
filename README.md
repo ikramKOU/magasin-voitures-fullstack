@@ -26,8 +26,8 @@ Node.js & npm
 
 Installation et lancement
 1. Cloner le projet
-git clone https://github.com/<votre-utilisateur>/<nom-du-projet>.git
-cd <nom-du-projet>
+git clone https://github.com/ikramKOU/magasin-voitures-fullstack.git
+cd magasin-voitures-fullstack
 
 2. Lancer les containers Docker
 
@@ -71,7 +71,7 @@ Toutes les routes backend utilisent Spring Boot et exposent des endpoints REST.
 
 Exemple : récupérer toutes les voitures
 
-GET http://localhost:8081/api/voitures
+GET http://localhost:8081/voitures
 
 
 Tu peux tester avec Postman ou un navigateur (GET uniquement).
